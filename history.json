@@ -1,21 +1,5 @@
 [
   {
-    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
-    "ctaKeyword": "DEEPSEEK",
-    "date": "2026-11-06",
-    "timestamp": 1793955122,
-    "postId": "6aed95317b7e47e8f41bc0ee",
-    "postUrl": null
-  },
-  {
-    "topic": "Claude Code CLI: Autonomous Terminal Engineer",
-    "ctaKeyword": "CODE",
-    "date": "2026-11-06",
-    "timestamp": 1794000260,
-    "postId": "6aee45849214322f68b17eb3",
-    "postUrl": null
-  },
-  {
     "topic": "Claude Code CLI: Autonomous Terminal Engineer",
     "ctaKeyword": "CODE",
     "date": "2026-11-07",
@@ -397,6 +381,22 @@
     "date": "2026-11-28",
     "timestamp": 1795859587,
     "postId": "6b0aa4832eb719ec56fe0fc7",
+    "postUrl": null
+  },
+  {
+    "topic": "Browser-Use: Autonomous 24/7 Web Agent",
+    "ctaKeyword": "BROWSER",
+    "date": "2026-11-29",
+    "timestamp": 1795945610,
+    "postId": "6b0bf48addde5ee10f13d62e",
+    "postUrl": null
+  },
+  {
+    "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
+    "ctaKeyword": "MCP",
+    "date": "2026-11-29",
+    "timestamp": 1795945800,
+    "postId": "6b0bf5486bb6589bea634b4a",
     "postUrl": null
   }
 ]
