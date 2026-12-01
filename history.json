@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
-    "ctaKeyword": "MCP",
-    "date": "2026-11-08",
-    "timestamp": 1794126506,
-    "postId": "6af032aa004e4879a7a4eb40",
-    "postUrl": null
-  },
-  {
-    "topic": "Browser-Use: Autonomous 24/7 Web Agent",
-    "ctaKeyword": "BROWSER",
-    "date": "2026-11-08",
-    "timestamp": 1794126541,
-    "postId": "6af032cd562f2e6de9a74891",
-    "postUrl": null
-  },
-  {
     "topic": "Cursor Composer: Multi-File Autonomous Refactors",
     "ctaKeyword": "COMPOSER",
     "date": "2026-11-09",
@@ -397,6 +381,22 @@
     "date": "2026-11-30",
     "timestamp": 1796036290,
     "postId": "6b0d56c26ff365c0336f7666",
+    "postUrl": null
+  },
+  {
+    "topic": "Supabase pgvector: Infinite Memory for AI Agents",
+    "ctaKeyword": "MEMORY",
+    "date": "2026-12-01",
+    "timestamp": 1796106937,
+    "postId": "6b0e6ab9d9c179bf355debd4",
+    "postUrl": null
+  },
+  {
+    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
+    "ctaKeyword": "DEEPSEEK",
+    "date": "2026-12-01",
+    "timestamp": 1796106964,
+    "postId": "6b0e6ad3ea667602cb948263",
     "postUrl": null
   }
 ]
