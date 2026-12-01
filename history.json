@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Cursor Composer: Multi-File Autonomous Refactors",
-    "ctaKeyword": "COMPOSER",
-    "date": "2026-11-09",
-    "timestamp": 1794214670,
-    "postId": "6af18b0e796ccae266980d0d",
-    "postUrl": null
-  },
-  {
-    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
-    "ctaKeyword": "DEEPSEEK",
-    "date": "2026-11-09",
-    "timestamp": 1794214697,
-    "postId": "6af18b287522f65ac0d11809",
-    "postUrl": null
-  },
-  {
     "topic": "Supabase pgvector: Infinite Memory for AI Agents",
     "ctaKeyword": "MEMORY",
     "date": "2026-11-10",
@@ -397,6 +381,22 @@
     "date": "2026-12-01",
     "timestamp": 1796106964,
     "postId": "6b0e6ad3ea667602cb948263",
+    "postUrl": null
+  },
+  {
+    "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
+    "ctaKeyword": "MCP",
+    "date": "2026-12-01",
+    "timestamp": 1796149758,
+    "postId": "6b0f11fe50976ccd50810076",
+    "postUrl": null
+  },
+  {
+    "topic": "Claude Code CLI: Autonomous Terminal Engineer",
+    "ctaKeyword": "CODE",
+    "date": "2026-12-01",
+    "timestamp": 1796149786,
+    "postId": "6b0f121932ecba1ae6771afb",
     "postUrl": null
   }
 ]
