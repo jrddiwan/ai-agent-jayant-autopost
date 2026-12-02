@@ -3,14 +3,6 @@
     "topic": "Supabase pgvector: Infinite Memory for AI Agents",
     "ctaKeyword": "MEMORY",
     "date": "2026-11-10",
-    "timestamp": 1794269039,
-    "postId": "6af25f6fb59b34913a44cdaf",
-    "postUrl": null
-  },
-  {
-    "topic": "Supabase pgvector: Infinite Memory for AI Agents",
-    "ctaKeyword": "MEMORY",
-    "date": "2026-11-10",
     "timestamp": 1794301600,
     "postId": "6af2dea01586e43ae340a0ac",
     "postUrl": null
@@ -397,6 +389,14 @@
     "date": "2026-12-01",
     "timestamp": 1796149786,
     "postId": "6b0f121932ecba1ae6771afb",
+    "postUrl": null
+  },
+  {
+    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
+    "ctaKeyword": "DEEPSEEK",
+    "date": "2026-12-02",
+    "timestamp": 1796219108,
+    "postId": "6b1020e3fbcc9045e1cfd8e8",
     "postUrl": null
   }
 ]
