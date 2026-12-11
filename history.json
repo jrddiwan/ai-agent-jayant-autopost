@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Supabase pgvector: Infinite Memory for AI Agents",
-    "ctaKeyword": "MEMORY",
-    "date": "2026-11-19",
-    "timestamp": 1795081636,
-    "postId": "6afec5a4a51c94c1af707d23",
-    "postUrl": null
-  },
-  {
-    "topic": "Cursor Composer: Multi-File Autonomous Refactors",
-    "ctaKeyword": "COMPOSER",
-    "date": "2026-11-19",
-    "timestamp": 1795081829,
-    "postId": "6afec664f2dcc4718e570644",
-    "postUrl": null
-  },
-  {
     "topic": "Cursor Composer: Multi-File Autonomous Refactors",
     "ctaKeyword": "COMPOSER",
     "date": "2026-11-19",
@@ -397,6 +381,22 @@
     "date": "2026-12-10",
     "timestamp": 1796919520,
     "postId": "6b1ad0e08ca816b7a62f2d26",
+    "postUrl": null
+  },
+  {
+    "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
+    "ctaKeyword": "MCP",
+    "date": "2026-12-11",
+    "timestamp": 1796975968,
+    "postId": "6b1bad60d26164b7b9f421e4",
+    "postUrl": null
+  },
+  {
+    "topic": "Claude Code CLI: Autonomous Terminal Engineer",
+    "ctaKeyword": "CODE",
+    "date": "2026-12-11",
+    "timestamp": 1796975999,
+    "postId": "6b1bad7f8bef3245b3649ffc",
     "postUrl": null
   }
 ]
