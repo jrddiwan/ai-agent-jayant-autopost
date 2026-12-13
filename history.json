@@ -3,14 +3,6 @@
     "topic": "Browser-Use: Autonomous 24/7 Web Agent",
     "ctaKeyword": "BROWSER",
     "date": "2026-11-22",
-    "timestamp": 1795338940,
-    "postId": "6b02b2bbcc364169c1401f0e",
-    "postUrl": null
-  },
-  {
-    "topic": "Browser-Use: Autonomous 24/7 Web Agent",
-    "ctaKeyword": "BROWSER",
-    "date": "2026-11-22",
     "timestamp": 1795339137,
     "postId": "6b02b381024796909239fe24",
     "postUrl": null
@@ -397,6 +389,14 @@
     "date": "2026-12-13",
     "timestamp": 1797142753,
     "postId": "6b1e38e14e5641fbcca50e7b",
+    "postUrl": null
+  },
+  {
+    "topic": "Cursor Composer: Multi-File Autonomous Refactors",
+    "ctaKeyword": "COMPOSER",
+    "date": "2026-12-13",
+    "timestamp": 1797175439,
+    "postId": "6b1eb88f4e5641fbccce189a",
     "postUrl": null
   }
 ]
