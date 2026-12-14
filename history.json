@@ -2,22 +2,6 @@
   {
     "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
     "ctaKeyword": "MCP",
-    "date": "2026-11-23",
-    "timestamp": 1795428704,
-    "postId": "6b04116063ce787ca5acbcf5",
-    "postUrl": null
-  },
-  {
-    "topic": "Supabase pgvector: Infinite Memory for AI Agents",
-    "ctaKeyword": "MEMORY",
-    "date": "2026-11-23",
-    "timestamp": 1795428901,
-    "postId": "6b04122595bbdb5492eae52e",
-    "postUrl": null
-  },
-  {
-    "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
-    "ctaKeyword": "MCP",
     "date": "2026-11-24",
     "timestamp": 1795521437,
     "postId": "6b057b9d58db0b423cdd0f1b",
@@ -397,6 +381,22 @@
     "date": "2026-12-14",
     "timestamp": 1797228881,
     "postId": "6b1f89504e5641fbcc094285",
+    "postUrl": null
+  },
+  {
+    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
+    "ctaKeyword": "DEEPSEEK",
+    "date": "2026-12-14",
+    "timestamp": 1797266707,
+    "postId": "6b201d131dbe0d41261de908",
+    "postUrl": null
+  },
+  {
+    "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
+    "ctaKeyword": "MCP",
+    "date": "2026-12-14",
+    "timestamp": 1797266737,
+    "postId": "6b201d311dbe0d41261dee8e",
     "postUrl": null
   }
 ]
