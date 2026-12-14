@@ -1,13 +1,5 @@
 [
   {
-    "topic": "Browser-Use: Autonomous 24/7 Web Agent",
-    "ctaKeyword": "BROWSER",
-    "date": "2026-11-22",
-    "timestamp": 1795339137,
-    "postId": "6b02b381024796909239fe24",
-    "postUrl": null
-  },
-  {
     "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
     "ctaKeyword": "MCP",
     "date": "2026-11-23",
@@ -397,6 +389,14 @@
     "date": "2026-12-13",
     "timestamp": 1797175439,
     "postId": "6b1eb88f4e5641fbccce189a",
+    "postUrl": null
+  },
+  {
+    "topic": "Supabase pgvector: Infinite Memory for AI Agents",
+    "ctaKeyword": "MEMORY",
+    "date": "2026-12-14",
+    "timestamp": 1797228881,
+    "postId": "6b1f89504e5641fbcc094285",
     "postUrl": null
   }
 ]
