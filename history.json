@@ -1,13 +1,5 @@
 [
   {
-    "topic": "Browser-Use: Autonomous 24/7 Web Agent",
-    "ctaKeyword": "BROWSER",
-    "date": "2026-12-05",
-    "timestamp": 1796510372,
-    "postId": "6b1492a4917a597feb6567c9",
-    "postUrl": null
-  },
-  {
     "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
     "ctaKeyword": "MCP",
     "date": "2026-12-05",
@@ -397,6 +389,14 @@
     "date": "2026-12-23",
     "timestamp": 1798060534,
     "postId": "6b2c39f63503cc1080ca419d",
+    "postUrl": null
+  },
+  {
+    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
+    "ctaKeyword": "DEEPSEEK",
+    "date": "2026-12-24",
+    "timestamp": 1798099941,
+    "postId": "6b2cd3e5f3f624c49fca0242",
     "postUrl": null
   }
 ]
