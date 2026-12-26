@@ -2,22 +2,6 @@
   {
     "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
     "ctaKeyword": "DEEPSEEK",
-    "date": "2026-12-07",
-    "timestamp": 1796640796,
-    "postId": "6b16901c5d1f66e3f97af504",
-    "postUrl": null
-  },
-  {
-    "topic": "Cursor Composer: Multi-File Autonomous Refactors",
-    "ctaKeyword": "COMPOSER",
-    "date": "2026-12-08",
-    "timestamp": 1796705623,
-    "postId": "6b178d57b0e92e6cb1c3dfdb",
-    "postUrl": null
-  },
-  {
-    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
-    "ctaKeyword": "DEEPSEEK",
     "date": "2026-12-08",
     "timestamp": 1796705651,
     "postId": "6b178d73ca111b1e872fb242",
@@ -397,6 +381,22 @@
     "date": "2026-12-25",
     "timestamp": 1798233249,
     "postId": "6b2edca120526577bb80be11",
+    "postUrl": null
+  },
+  {
+    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
+    "ctaKeyword": "DEEPSEEK",
+    "date": "2026-12-26",
+    "timestamp": 1798272315,
+    "postId": "6b2f753b1190b2fe84ef39b2",
+    "postUrl": null
+  },
+  {
+    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
+    "ctaKeyword": "DEEPSEEK",
+    "date": "2026-12-26",
+    "timestamp": 1798272511,
+    "postId": "6b2f75ffb240e18b87d8de4f",
     "postUrl": null
   }
 ]
