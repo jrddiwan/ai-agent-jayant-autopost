@@ -1,13 +1,5 @@
 [
   {
-    "topic": "Cursor Composer: Multi-File Autonomous Refactors",
-    "ctaKeyword": "COMPOSER",
-    "date": "2026-12-08",
-    "timestamp": 1796734017,
-    "postId": "6b17fc412049c50ec1184d79",
-    "postUrl": null
-  },
-  {
     "topic": "Claude Code CLI: Autonomous Terminal Engineer",
     "ctaKeyword": "CODE",
     "date": "2026-12-09",
@@ -397,6 +389,14 @@
     "date": "2026-12-27",
     "timestamp": 1798358757,
     "postId": "6b30c6e53b7750b7ea5de6c3",
+    "postUrl": null
+  },
+  {
+    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
+    "ctaKeyword": "DEEPSEEK",
+    "date": "2026-12-27",
+    "timestamp": 1798403483,
+    "postId": "6b31759b7b4f623d92989ae1",
     "postUrl": null
   }
 ]
