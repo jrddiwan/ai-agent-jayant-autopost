@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Claude Code CLI: Autonomous Terminal Engineer",
-    "ctaKeyword": "CODE",
-    "date": "2026-12-09",
-    "timestamp": 1796780740,
-    "postId": "6b18b2c403621d50715649b8",
-    "postUrl": null
-  },
-  {
-    "topic": "Claude Code CLI: Autonomous Terminal Engineer",
-    "ctaKeyword": "CODE",
-    "date": "2026-12-09",
-    "timestamp": 1796825223,
-    "postId": "6b196086feec3c12134fdf77",
-    "postUrl": null
-  },
-  {
     "topic": "Browser-Use: Autonomous 24/7 Web Agent",
     "ctaKeyword": "BROWSER",
     "date": "2026-12-10",
@@ -397,6 +381,22 @@
     "date": "2026-12-27",
     "timestamp": 1798403483,
     "postId": "6b31759b7b4f623d92989ae1",
+    "postUrl": null
+  },
+  {
+    "topic": "Supabase pgvector: Infinite Memory for AI Agents",
+    "ctaKeyword": "MEMORY",
+    "date": "2026-12-28",
+    "timestamp": 1798449320,
+    "postId": "6b3228a81ba997d516395cef",
+    "postUrl": null
+  },
+  {
+    "topic": "Cursor Composer: Multi-File Autonomous Refactors",
+    "ctaKeyword": "COMPOSER",
+    "date": "2026-12-28",
+    "timestamp": 1798449512,
+    "postId": "6b322968292e10551fca1768",
     "postUrl": null
   }
 ]
