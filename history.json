@@ -1,13 +1,5 @@
 [
   {
-    "topic": "Cursor Composer: Multi-File Autonomous Refactors",
-    "ctaKeyword": "COMPOSER",
-    "date": "2026-12-11",
-    "timestamp": 1797010260,
-    "postId": "6b1c33532db604a5089243df",
-    "postUrl": null
-  },
-  {
     "topic": "Browser-Use: Autonomous 24/7 Web Agent",
     "ctaKeyword": "BROWSER",
     "date": "2026-12-12",
@@ -397,6 +389,14 @@
     "date": "2026-12-30",
     "timestamp": 1798621227,
     "postId": "6b34c829929979eff7b14e78",
+    "postUrl": null
+  },
+  {
+    "topic": "Model Context Protocol (MCP) Multi-Agent Swarm",
+    "ctaKeyword": "MCP",
+    "date": "2026-12-30",
+    "timestamp": 1798667902,
+    "postId": "6b357e7ebb0f54f22d8802af",
     "postUrl": null
   }
 ]
