@@ -2,14 +2,6 @@
   {
     "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
     "ctaKeyword": "DEEPSEEK",
-    "date": "2026-12-12",
-    "timestamp": 1797092586,
-    "postId": "6b1d74eaf30f22d706d76d8d",
-    "postUrl": null
-  },
-  {
-    "topic": "DeepSeek R1 Local Reasoning Engine on Ollama",
-    "ctaKeyword": "DEEPSEEK",
     "date": "2026-12-13",
     "timestamp": 1797142753,
     "postId": "6b1e38e14e5641fbcca50e7b",
@@ -397,6 +389,14 @@
     "date": "2026-12-31",
     "timestamp": 1798707518,
     "postId": "6b36193e2d966fc1e315d435",
+    "postUrl": null
+  },
+  {
+    "topic": "Claude Code CLI: Autonomous Terminal Engineer",
+    "ctaKeyword": "CODE",
+    "date": "2026-12-31",
+    "timestamp": 1798753686,
+    "postId": "6b36cd95bb0f54f22d1a7856",
     "postUrl": null
   }
 ]
